@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Milind Kumar Singh — Systems, Data &amp; ML</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ambient-orb orb-2" aria-hidden="true"></div>
+
+  <!-- TOP BAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="status-dot"></span>
+        <span>MILIND KUMAR SINGH</span>
+        <span class="logo-tag">/ MANIT</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#projects">Work</a>
+        <a href="#skills">Stack</a>
+        <a href="#contact">Contact</a>
+        <div class="resume-menu">
+          <button class="nav-cta resume-trigger" type="button" aria-expanded="false">
+            Resume &#9662;
+          </button>
+          <div class="resume-dropdown">
+            <a href="assets/resume-sde.pdf" target="_blank">
+              <strong>SDE Resume</strong>
+              <span>Backend, C++, Systems &amp; Web &#8599;</span>
+            </a>
+            <a href="assets/resume-data.pdf" target="_blank">
+              <strong>Data / ML Resume</strong>
+              <span>Analytics, Modeling &amp; RAG &#8599;</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ASYMMETRIC SPLIT HERO -->
+  <section class="hero container hero-grid">
+    <div class="hero-left">
+      <div class="hero-pill reveal">
+        <span class="pulse"></span>
+        <span>Civil Engg @ MANIT Bhopal &bull; Software &amp; ML</span>
+      </div>
+
+      <h1 class="hero-title reveal">
+        I build <span class="gradient-text">data &amp; systems tools</span>—and measure where they break.
+      </h1>
+
+      <p class="hero-sub reveal">
+        Full-stack web apps, race forecasting models, WebSocket telemetry replay, and evaluation-driven RAG. I care more about honest benchmarks and edge cases than inflated demo numbers.
+      </p>
+
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn btn-primary">
+          <span>Inspect Builds</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+        </a>
+        <a href="https://github.com/Milind2805" target="_blank" class="btn btn-glass">GitHub &#8599;</a>
+        <a href="https://linkedin.com/in/milind-kumar-singh-a84173382" target="_blank" class="btn btn-glass">LinkedIn &#8599;</a>
+        <a href="mailto:milindsingh316@gmail.com" class="btn btn-glass">Email</a>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE CONSOLE SNAPSHOT -->
+    <aside class="hero-console reveal" aria-label="Project benchmark snapshot">
+      <div class="console-top">
+        <span class="console-dots"><i></i><i></i><i></i></span>
+        <span class="console-title">eval_summary.log</span>
+      </div>
+      <div class="console-body">
+        <div class="console-row">
+          <span class="c-key">apexpredict (2022–25)</span>
+          <span class="c-val amber">58.7% win &middot; 1.129 ll</span>
+        </div>
+        <div class="console-row">
+          <span class="c-key">pitwall (8-fold cv)</span>
+          <span class="c-val lime">0.782 log loss</span>
+        </div>
+        <div class="console-row">
+          <span class="c-key">bidsense (16-q suite)</span>
+          <span class="c-val coral">13 OK / 0 WRONG</span>
+        </div>
+        <div class="console-row">
+          <span class="c-key">manit-civil-portal</span>
+          <span class="c-val">RLS + 60s signed URLs</span>
+        </div>
+        <div class="console-foot">
+          <span>4 deployed / tested builds</span>
+          <span class="c-ok">● honest evals</span>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <main class="container">
+    <section id="projects" class="section">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-kicker">[01] SELECTED BUILDS</span>
+          <h2>Projects &amp; Findings</h2>
+        </div>
+
+        <div class="filter-bar" role="tablist">
+          <button class="filter-btn active" data-filter="all">All (4)</button>
+          <button class="filter-btn" data-filter="ml">ML &amp; Data</button>
+          <button class="filter-btn" data-filter="systems">Systems</button>
+          <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- 01 -->
+        <article class="card spotlight-card accent-lime reveal" data-category="fullstack">
+          <div class="card-glow"></div>
+          <div class="card-content">
+            <div class="card-top">
+              <span class="index-num">01</span>
+              <span class="tag-pill live"><span class="dot"></span> Live Portal</span>
+            </div>
+
+            <h3>MANIT Civil Portal</h3>
+            <p class="card-desc">
+              Study hub for department past papers, notes, and books with Google sign-in, moderator approval, private storage with 60s signed downloads, and Gemini topic tagging.
+            </p>
+
+            <div class="card-media">
+              <img src="assets/MANIT-Civil-Portal.png" alt="MANIT Civil Portal Screenshot" />
+            </div>
+
+            <div class="tech-row">
+              <span>Next.js 16</span>
+              <span>Tailwind</span>
+              <span>Supabase</span>
+              <span>Postgres RLS</span>
+              <span>Gemini</span>
+            </div>
+
+            <details class="deep-dive">
+              <summary>Architecture &amp; Access Control</summary>
+              <ul>
+                <li>Postgres Row-Level Security separates pending submissions from approved material.</li>
+                <li>Server-side permission checks generate 60s signed URLs from private storage.</li>
+                <li>Includes user reporting, moderator review queue, and Gemini question tagging.</li>
+              </ul>
+            </details>
+
+            <div class="card-links">
+              <a href="https://manit-civil-portal.vercel.app" target="_blank" class="link-primary">Live Demo &#8599;</a>
+              <a href="https://github.com/Milind2805/manit-civil-portal" target="_blank" class="link-secondary">Source &#8599;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 -->
+        <article class="card spotlight-card accent-amber reveal" data-category="ml fullstack">
+          <div class="card-glow"></div>
+          <div class="card-content">
+            <div class="card-top">
+              <span class="index-num">02</span>
+              <span class="tag-pill ml">Forecasting + API</span>
+            </div>
+
+            <h3>ApexPredict</h3>
+            <p class="card-desc">
+              F1 race winner and qualifying predictor trained on 175 races (2019–2026) with strict season-held-out validation, feature log-odds explanations, race simulation, and Monte Carlo projections.
+            </p>
+
+            <div class="card-media">
+              <img src="assets/ApexPredict.png" alt="ApexPredict Dashboard Screenshot" />
+            </div>
+
+            <div class="kpi-strip">
+              <div class="kpi">
+                <span class="kpi-val">58.7%</span>
+                <span class="kpi-lbl">Held-out winners (pole: 55.4%)</span>
+              </div>
+              <div class="kpi">
+                <span class="kpi-val">1.129</span>
+                <span class="kpi-lbl">Held-out log loss (2022–25)</span>
+              </div>
+            </div>
+
+            <div class="tech-row">
+              <span>Python</span>
+              <span>FastAPI</span>
+              <span>scikit-learn</span>
+              <span>pandas</span>
+              <span>Vanilla JS</span>
+            </div>
+
+            <details class="deep-dive">
+              <summary>Evaluation &amp; Honest Caveats</summary>
+              <ul>
+                <li>Shared <code>features.py</code> across training and live API prevents train/serve skew.</li>
+                <li>Dropped an earlier XGBoost + SMOTE setup after season splits exposed row-level leakage (96.4% inflated accuracy).</li>
+                <li>Pre-qualifying picks drop to 44.3% (1.541 log loss)—flagged openly in the app.</li>
+              </ul>
+            </details>
+
+            <div class="card-links">
+              <a href="https://apexpredict-app-fronte.vercel.app" target="_blank" class="link-primary">Live App &#8599;</a>
+              <a href="https://github.com/Milind2805/ApexPredict" target="_blank" class="link-secondary">GitHub &#8599;</a>
+              <a href="https://apexpredict-app.onrender.com/docs" target="_blank" class="link-secondary">API Docs &#8599;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 -->
+        <article class="card spotlight-card accent-coral reveal" data-category="systems ml">
+          <div class="card-glow"></div>
+          <div class="card-content">
+            <div class="card-top">
+              <span class="index-num">03</span>
+              <span class="tag-pill sys">Streaming + C++ Queue</span>
+            </div>
+
+            <h3>PitWall + QueueForge</h3>
+            <p class="card-desc">
+              Replay dashboard for 46 F1 races (2023–2024 OpenF1) streaming timing, telemetry, and lap-by-lap win probabilities over WebSockets while delegating jobs to my C++ job queue.
+            </p>
+
+            <div class="card-media">
+              <img src="assets/Pitwall_Dashboard.png" alt="PitWall Race Telemetry Dashboard Screenshot" />
+            </div>
+
+            <div class="kpi-strip">
+              <div class="kpi">
+                <span class="kpi-val">0.782</span>
+                <span class="kpi-lbl">8-fold CV log loss (46 races)</span>
+              </div>
+              <div class="kpi">
+                <span class="kpi-val">~385k</span>
+                <span class="kpi-lbl">Events streamed (Italian GP)</span>
+              </div>
+            </div>
+
+            <div class="tech-row">
+              <span>Python</span>
+              <span>FastAPI</span>
+              <span>WebSockets</span>
+              <span>C++ QueueForge</span>
+              <span>HistGradientBoosting</span>
+            </div>
+
+            <details class="deep-dive">
+              <summary>Queue Behavior &amp; Leak Fix</summary>
+              <ul>
+                <li>Sends per-lap jobs to <strong>QueueForge</strong> (C++ priority broker) with visibility timeouts, worker crash recovery, and stale-run filtering.</li>
+                <li>Scored strictly out-of-fold so no race is predicted by a model trained on it.</li>
+                <li>Fixed a look-ahead leak after parity checks (honest log loss moved 0.754 &rarr; 0.782).</li>
+              </ul>
+            </details>
+
+            <div class="card-links">
+              <a href="https://github.com/Milind2805/QueueForge" target="_blank" class="link-primary">QueueForge Repo &#8599;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04 -->
+        <article class="card spotlight-card accent-amber reveal" data-category="ml fullstack">
+          <div class="card-glow"></div>
+          <div class="card-content">
+            <div class="card-top">
+              <span class="index-num">04</span>
+              <span class="tag-pill rag">Eval-First RAG</span>
+            </div>
+
+            <h3>BidSense</h3>
+            <p class="card-desc">
+              Page-cited Q&amp;A over construction tender PDFs (including scanned pages), tuned against a 16-question benchmark rather than hand-picked demos.
+            </p>
+
+            <div class="card-media">
+              <img src="assets/BidSense.png" alt="BidSense Tender RAG App Screenshot" />
+            </div>
+
+            <div class="kpi-strip">
+              <div class="kpi">
+                <span class="kpi-val">13 / 16</span>
+                <span class="kpi-lbl">Verified OK (up from 8/16)</span>
+              </div>
+              <div class="kpi">
+                <span class="kpi-val">0</span>
+                <span class="kpi-lbl">Wrong answers on benchmark</span>
+              </div>
+            </div>
+
+            <div class="tech-row">
+              <span>Python</span>
+              <span>Hybrid Search</span>
+              <span>Embeddings</span>
+              <span>Gemini API</span>
+              <span>Streamlit</span>
+            </div>
+
+            <details class="deep-dive">
+              <summary>Retrieval Changes &amp; Edge Cases</summary>
+              <ul>
+                <li>Top-5 hybrid (8 OK, 5 WRONG) &rarr; Top-10 + neighbor chunks + query rewriting (13 OK, 3 CHECK, 0 WRONG).</li>
+                <li>Table-aware ~500-char chunking keeps numbers paired with tender row labels.</li>
+                <li>Flags conflicting EMD figures across pages instead of silently picking one.</li>
+              </ul>
+            </details>
+
+            <div class="card-links">
+              <a href="https://tenderrag-kfh9jgdadjg9jgyasb6dtz.streamlit.app/" target="_blank" class="link-primary">Live Demo &#8599;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-kicker">[02] CAPABILITIES</span>
+          <h2>Technical Stack</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card spotlight-card reveal">
+          <div class="card-glow"></div>
+          <div class="card-content">
+            <span class="skill-idx">01 // CORE</span>
+            <h3>Languages</h3>
+            <div class="pill-wrap">
+              <span>C++</span><span>Python</span><span>C</span><span>SQL</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card spotlight-card reveal">
+          <div class="card-glow"></div>
+          <div class="card-content">
+            <span class="skill-idx">02 // WEB &amp; API</span>
+            <h3>Backend &amp; Apps</h3>
+            <div class="pill-wrap">
+              <span>FastAPI</span><span>Next.js</span><span>WebSockets</span><span>Tailwind CSS</span><span>HTML/CSS</span><span>Streamlit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card spotlight-card reveal">
+          <div class="card-glow"></div>
+          <div class="card-content">
+            <span class="skill-idx">03 // DATA &amp; ML</span>
+            <h3>Modeling &amp; Eval</h3>
+            <div class="pill-wrap">
+              <span>scikit-learn</span><span>pandas</span><span>NumPy</span><span>Power BI</span><span>Hybrid RAG</span><span>Backtesting</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card spotlight-card reveal">
+          <div class="card-glow"></div>
+          <div class="card-content">
+            <span class="skill-idx">04 // OPS &amp; DATA</span>
+            <h3>Storage &amp; Infra</h3>
+            <div class="pill-wrap">
+              <span>PostgreSQL</span><span>SQLite</span><span>Supabase</span><span>Git &amp; GitHub</span><span>Linux</span><span>Vercel / Render</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+      <div class="contact-box spotlight-card">
+        <div class="card-glow"></div>
+        <div class="card-content contact-inner">
+          <div>
+            <span class="section-kicker">[03] CONTACT</span>
+            <h2>Let's build something solid.</h2>
+            <p>Open to SDE, backend, data, and ML roles or technical collaborations.</p>
+          </div>
+          <div class="contact-actions">
+            <a href="mailto:milindsingh316@gmail.com" class="btn btn-primary">milindsingh316@gmail.com</a>
+            <a href="assets/resume-sde.pdf" target="_blank" class="btn btn-glass">SDE Resume &#8599;</a>
+            <a href="assets/resume-data.pdf" target="_blank" class="btn btn-glass">Data / ML Resume &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>Milind Kumar Singh</span>
+    <span>Semantic HTML, CSS &amp; vanilla JS &bull; No bloated frameworks.</span>
+  </footer>
+
+  <script>
+    // 1. Mouse-tracking spotlight glow
+    document.querySelectorAll('.spotlight-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+      });
+    });
+
+    // 2. Interactive category filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.projects-grid .card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+
+        projectCards.forEach(card => {
+          const cats = card.dataset.category.split(' ');
+          if (filter === 'all' || cats.includes(filter)) {
+            card.style.display = 'flex';
+            requestAnimationFrame(() => card.classList.add('visible'));
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // 3. Scroll reveal observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // 4. Dual-resume dropdown mobile tap toggle
+    const resumeMenu = document.querySelector('.resume-menu');
+    const resumeTrigger = document.querySelector('.resume-trigger');
+
+    resumeTrigger.addEventListener('click', e => {
+      e.stopPropagation();
+      const isOpen = resumeMenu.classList.toggle('open');
+      resumeTrigger.setAttribute('aria-expanded', isOpen);
+    });
+
+    document.addEventListener('click', () => {
+      resumeMenu.classList.remove('open');
+      resumeTrigger.setAttribute('aria-expanded', 'false');
+    });
+  </script>
+</body>
+</html>
