@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Milind Kumar Singh — Systems, Data &amp; ML</title>
   <meta name="description" content="Milind Kumar Singh, civil engineering student at MANIT Bhopal. Builds data and systems tools: F1 forecasting, WebSocket telemetry replay, a C++ job queue, evaluation-first RAG and a crack classifier." />
-  <meta name="theme-color" content="#f2eee3" />
+  <meta name="theme-color" content="#0b0d10" />
+  <meta name="color-scheme" content="dark" />
   <link rel="canonical" href="https://milind2805.github.io/portfolio/" />
 
   <meta property="og:type" content="website" />
@@ -15,22 +16,12 @@
   <meta property="og:image" content="https://milind2805.github.io/portfolio/assets/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f2eee3'/%3E%3Crect x='3' y='3' width='58' height='58' fill='none' stroke='%2316181d' stroke-width='4'/%3E%3Ctext x='32' y='44' font-family='monospace' font-size='32' font-weight='700' text-anchor='middle' fill='%23c8321b'%3EM%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0d10'/%3E%3Crect x='0' y='54' width='64' height='10' fill='%23b14cff'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='38' font-weight='800' text-anchor='middle' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E" />
 
-  <link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="style.css" />
 
-  <script>
-    (function () {
-      var d = document.documentElement;
-      d.classList.add('js');
-      try {
-        var t = localStorage.getItem('theme');
-        if (t === 'blueprint' || t === 'paper') d.dataset.theme = t;
-        else if (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) d.dataset.theme = 'blueprint';
-      } catch (e) {}
-    })();
-  </script>
+  <script>document.documentElement.classList.add('js');</script>
   <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 
   <script type="application/ld+json">
@@ -52,27 +43,33 @@
 
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- TOP BAR -->
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#" class="logo" aria-label="Milind Kumar Singh, back to top">
-        <span class="logo-mark">MKS</span>
-        <span class="logo-name">Milind Kumar Singh</span>
+  <!-- TIMING BAR -->
+  <header class="topbar">
+    <div class="container bar-inner">
+      <a href="#" class="brand" aria-label="Milind Kumar Singh, back to top">
+        <span class="brand-mark">MKS</span>
+        <span class="brand-name">Milind Kumar Singh</span>
       </a>
+
+      <p class="status" aria-label="Session status">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span class="st-live">LIVE</span>
+        <span class="st-sep" aria-hidden="true">|</span>
+        <span class="st-flag"><i class="flag green" aria-hidden="true"></i>GREEN FLAG</span>
+        <span class="st-sep hide-md" aria-hidden="true">|</span>
+        <span class="hide-md">LAP 04 / 04</span>
+        <span class="st-sep hide-md" aria-hidden="true">|</span>
+        <time class="clock hide-md" id="clock" aria-hidden="true">--:--:--</time>
+      </p>
+
       <nav class="nav-links" aria-label="Primary">
-        <a href="#projects">Work</a>
-        <a href="#more" class="hide-sm">Details</a>
-        <a href="#notes" class="hide-sm">Notes</a>
-        <a href="#skills" class="hide-sm">Stack</a>
-        <a href="#contact" class="hide-sm">Contact</a>
-        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Blueprint theme">
-          <span class="theme-ico" aria-hidden="true"></span>
-          <span class="theme-txt">Blueprint</span>
-        </button>
+        <a href="#timing" class="hide-md">Timing</a>
+        <a href="#support" class="hide-md">Support</a>
+        <a href="#control" class="hide-md">Control</a>
+        <a href="#radio" class="hide-md">Radio</a>
+        <a href="#pitwall" class="hide-md">Pit wall</a>
         <div class="resume-menu">
-          <button class="resume-trigger" type="button" aria-expanded="false" aria-haspopup="true">
-            Resume &#9662;
-          </button>
+          <button class="resume-trigger" type="button" aria-expanded="false" aria-haspopup="true">Resume &#9662;</button>
           <div class="resume-dropdown">
             <a href="assets/resume-sde.pdf" target="_blank" rel="noopener noreferrer">
               <strong>SDE Resume</strong>
@@ -86,15 +83,20 @@
         </div>
       </nav>
     </div>
+    <div class="sectorline" aria-hidden="true"><i></i><i></i><i></i></div>
   </header>
 
-  <!-- SHEET 01: OVERVIEW -->
+  <!-- HERO -->
   <section class="hero container" aria-labelledby="hero-title">
+    <svg class="trace" viewBox="0 0 1000 140" preserveAspectRatio="none" aria-hidden="true">
+      <path pathLength="1" d="M0,120 L60,40 L120,40 L160,110 L200,118 L260,30 L330,30 L380,100 L430,60 L500,60 L540,120 L600,25 L700,25 L760,95 L820,95 L880,35 L960,35 L1000,110" />
+    </svg>
+
     <div class="hero-left">
-      <p class="kicker reveal">SHEET 01 / 06 &nbsp;·&nbsp; OVERVIEW &nbsp;·&nbsp; CIVIL ENGG @ MANIT BHOPAL</p>
+      <p class="kicker reveal">SESSION: PORTFOLIO &nbsp;·&nbsp; CIRCUIT: MANIT BHOPAL &nbsp;·&nbsp; CIVIL ENGG, SOFTWARE &amp; ML</p>
 
       <h1 class="hero-title reveal" id="hero-title">
-        I build data &amp; systems tools—and <span class="mark">measure where they break.</span>
+        I build data &amp; systems tools—and <span class="hl">measure where they break.</span>
       </h1>
 
       <p class="hero-sub reveal">
@@ -102,444 +104,446 @@
       </p>
 
       <div class="hero-actions reveal">
-        <a href="#projects" class="btn btn-primary">Inspect builds &#8595;</a>
+        <a href="#timing" class="btn btn-primary">Open timing &#8595;</a>
         <a href="https://github.com/Milind2805" target="_blank" rel="noopener noreferrer" class="btn">GitHub &#8599;</a>
         <a href="https://linkedin.com/in/milind-kumar-singh-a84173382" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn &#8599;</a>
         <a href="mailto:milindsingh316@gmail.com" class="btn">Email</a>
       </div>
 
-      <p class="live" id="gh-status" hidden></p>
+      <p class="live-line" id="gh-status" hidden></p>
     </div>
 
-    <figure class="fig reveal" aria-labelledby="fig1-cap">
-      <figcaption class="fig-title" id="fig1-cap">FIG. 1 — FIRST NUMBER vs. HONEST NUMBER</figcaption>
-
-      <div class="fig-row bad" style="--a:96.4; --b:58.7; --lo:58.7; --w:37.7; --base:55.4">
-        <div class="fig-label"><b>ApexPredict</b><span>winner accuracy, %</span></div>
-        <div class="track" aria-hidden="true">
-          <i class="base" title="pole baseline 55.4%"></i>
-          <i class="span"></i>
-          <i class="dot first"></i>
-          <i class="dot honest"></i>
-        </div>
-        <div class="scale" aria-hidden="true"><span>0</span><span>pole 55.4</span><span>100</span></div>
-        <p class="fig-note"><s>96.4</s> &rarr; <strong>58.7</strong> &nbsp;leakage removed, season-held-out</p>
-        <span class="sr-only">ApexPredict winner accuracy fell from 96.4 to 58.7 percent once row-level leakage was removed. The pole-position baseline is 55.4 percent.</span>
-      </div>
-
-      <div class="fig-row bad" style="--a:51.3; --b:60.7; --lo:51.3; --w:9.4">
-        <div class="fig-label"><b>PitWall</b><span>log loss, lower is better</span></div>
-        <div class="track" aria-hidden="true">
-          <i class="span"></i>
-          <i class="dot first"></i>
-          <i class="dot honest"></i>
-        </div>
-        <div class="scale" aria-hidden="true"><span>0.60</span><span>axis zoomed</span><span>0.90</span></div>
-        <p class="fig-note"><s>0.754</s> &rarr; <strong>0.782</strong> &nbsp;look-ahead leak fixed</p>
-        <span class="sr-only">PitWall log loss moved from 0.754 to 0.782 after a look-ahead leak was fixed. Lower is better.</span>
-      </div>
-
-      <div class="fig-row good" style="--a:50; --b:81.25; --lo:50; --w:31.25">
-        <div class="fig-label"><b>BidSense</b><span>answers verified OK, of 16</span></div>
-        <div class="track" aria-hidden="true">
-          <i class="span"></i>
-          <i class="dot first"></i>
-          <i class="dot honest"></i>
-        </div>
-        <div class="scale" aria-hidden="true"><span>0</span><span></span><span>16</span></div>
-        <p class="fig-note"><s>8</s> &rarr; <strong>13</strong> &nbsp;retrieval rebuilt, 0 wrong</p>
-        <span class="sr-only">BidSense verified answers rose from 8 to 13 out of 16 after retrieval was rebuilt, with zero wrong answers.</span>
-      </div>
-
-      <p class="fig-legend"><span class="lg first"></span> first number &nbsp; <span class="lg honest"></span> number I stand behind &nbsp;·&nbsp; own scale per row</p>
-    </figure>
+    <div class="delta reveal">
+      <table>
+        <caption>CORRECTIONS &mdash; FIRST NUMBER vs. THE NUMBER I STAND BEHIND</caption>
+        <thead>
+          <tr><th scope="col">Project</th><th scope="col" class="num">First</th><th scope="col" class="num">Now</th><th scope="col" class="num">Δ</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><span class="code" style="--team:#ff8a1f">APX</span><span class="d-name">ApexPredict<small>winner accuracy, %</small></span></th>
+            <td class="num first">96.4</td>
+            <td class="num">58.7</td>
+            <td class="num"><b class="chip bad">−37.7</b></td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="code" style="--team:#ff4d6d">PIT</span><span class="d-name">PitWall<small>log loss, lower is better</small></span></th>
+            <td class="num first">0.754</td>
+            <td class="num">0.782</td>
+            <td class="num"><b class="chip bad">+0.028</b></td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="code" style="--team:#4c8dff">BID</span><span class="d-name">BidSense<small>verified OK, of 16</small></span></th>
+            <td class="num first">8</td>
+            <td class="num">13</td>
+            <td class="num"><b class="chip best">+5</b></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="delta-note"><b class="chip bad">red</b> inflated number corrected &nbsp; <b class="chip best">purple</b> real improvement</p>
+    </div>
   </section>
 
   <main class="container" id="main">
 
-    <!-- SHEET 02: DRAWINGS -->
-    <section id="projects" class="section" aria-labelledby="projects-h">
+    <!-- TIMING TOWER -->
+    <section id="timing" class="section" aria-labelledby="timing-h">
       <div class="sec-head reveal">
-        <h2 id="projects-h">Drawings</h2>
-        <span class="sub">Selected builds, with where each one broke</span>
-        <span class="sheet-no">SHEET 02 / 06</span>
+        <h2 id="timing-h">Timing</h2>
+        <span class="sub">Selected builds. Click a row for telemetry.</span>
       </div>
 
-      <!-- DWG 01 -->
-      <article class="plate reveal">
-        <div class="plate-media">
-          <div class="frame">
-            <span class="plate-no">PLATE 01</span>
-            <img src="assets/MANIT-Civil-Portal.webp" width="1400" height="758" loading="lazy" decoding="async" alt="MANIT Civil Portal home page: search box and semester-wise subject cards" />
-          </div>
-          <p class="cap">FIG. 2 — Civil Portal home, semester-wise subjects</p>
+      <div class="tower reveal">
+        <div class="tower-head" aria-hidden="true">
+          <span>POS</span><span>CODE</span><span>PROJECT</span><span class="c-cat">CLASS</span><span class="c-head">HEADLINE</span><span class="c-sec">S1 S2 S3</span><span class="c-upd">UPD</span><span></span>
         </div>
 
-        <div class="plate-body">
-          <p class="meta">DWG-01 &nbsp;·&nbsp; LIVE PORTAL <span class="pushed" data-repo="manit-civil-portal" hidden></span></p>
-          <h3>MANIT Civil Portal</h3>
-          <p class="desc">Study hub for department past papers, notes, and books with Google sign-in, moderator approval, private storage with 60s signed downloads, and Gemini topic tagging.</p>
-
-          <div class="results">
-            <div class="res"><span class="num">60s</span><span class="lbl">signed-URL lifetime on private files</span></div>
-            <div class="res"><span class="num">RLS</span><span class="lbl">pending vs approved split in Postgres</span></div>
+        <!-- 1 -->
+        <article class="car" style="--team:#27c4a8">
+          <button class="car-row" type="button" aria-expanded="true" aria-controls="p-civil">
+            <span class="pos">1</span>
+            <span class="code">CVP</span>
+            <span class="name">MANIT Civil Portal</span>
+            <span class="c-cat cat">Live portal</span>
+            <span class="c-head head"><b>60s</b> signed URLs</span>
+            <span class="c-sec sectors" aria-label="Source on GitHub, no held-out evaluation, live demo"><i class="on"></i><i></i><i class="on"></i></span>
+            <span class="c-upd upd" data-repo="manit-civil-portal">—</span>
+            <span class="chev" aria-hidden="true"></span>
+          </button>
+          <div class="car-panel" id="p-civil">
+            <div class="media">
+              <img src="assets/MANIT-Civil-Portal.webp" width="1400" height="758" loading="lazy" decoding="async" alt="MANIT Civil Portal home page: search box and semester-wise subject cards" />
+              <p class="cap">ONBOARD — Civil Portal home, semester-wise subjects</p>
+            </div>
+            <div class="body">
+              <p class="desc">Study hub for department past papers, notes, and books with Google sign-in, moderator approval, private storage with 60s signed downloads, and Gemini topic tagging.</p>
+              <div class="kpis">
+                <div><span class="k">60s</span><span class="l">signed-URL lifetime on private files</span></div>
+                <div><span class="k">RLS</span><span class="l">pending vs approved split in Postgres</span></div>
+              </div>
+              <div class="rc ok"><span class="rc-tag">GUARDRAIL</span><p>Uploads stay private until a moderator approves them, and downloads expire after 60 seconds.</p></div>
+              <ul class="stack"><li>Next.js 16</li><li>Tailwind</li><li>Supabase</li><li>Postgres RLS</li><li>Gemini</li></ul>
+              <ul class="notes">
+                <li>Postgres Row-Level Security separates pending submissions from approved material.</li>
+                <li>Server-side permission checks generate 60s signed URLs from private storage.</li>
+                <li>Includes user reporting, moderator review queue, and Gemini question tagging.</li>
+              </ul>
+              <p class="links">
+                <a class="primary" href="https://manit-civil-portal.vercel.app" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
+                <a href="https://github.com/Milind2805/manit-civil-portal" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+              </p>
+            </div>
           </div>
+        </article>
 
-          <div class="broke guard">
-            <b>GUARDRAIL</b>
-            <p>Uploads stay private until a moderator approves them, and downloads expire after 60 seconds.</p>
+        <!-- 2 -->
+        <article class="car" style="--team:#ff8a1f">
+          <button class="car-row" type="button" aria-expanded="false" aria-controls="p-apex">
+            <span class="pos">2</span>
+            <span class="code">APX</span>
+            <span class="name">ApexPredict</span>
+            <span class="c-cat cat">Forecasting + API</span>
+            <span class="c-head head"><b class="pu">58.7%</b> held-out winners</span>
+            <span class="c-sec sectors" aria-label="Source on GitHub, held-out evaluation, live demo"><i class="on"></i><i class="on pu"></i><i class="on"></i></span>
+            <span class="c-upd upd" data-repo="ApexPredict">—</span>
+            <span class="chev" aria-hidden="true"></span>
+          </button>
+          <div class="car-panel" id="p-apex">
+            <div class="media">
+              <img src="assets/ApexPredict.webp" width="1400" height="753" loading="lazy" decoding="async" alt="ApexPredict dashboard: win probability gauge and what-if sliders for a driver" />
+              <p class="cap">ONBOARD — ApexPredict what-if explorer</p>
+            </div>
+            <div class="body">
+              <p class="desc">F1 race winner and qualifying predictor trained on 175 races (2019–2026) with strict season-held-out validation, feature log-odds explanations, race simulation, and Monte Carlo projections.</p>
+              <div class="kpis">
+                <div><span class="k">58.7%</span><span class="l">held-out winners (pole: 55.4%)</span></div>
+                <div><span class="k">1.129</span><span class="l">held-out log loss, 2022–25</span></div>
+              </div>
+              <div class="rc"><span class="rc-tag">RACE CONTROL</span><p>XGBoost + SMOTE scored 96.4% until season splits exposed row-level leakage. Model dropped. Pre-qualifying picks fall to 44.3%, and the app says so.</p></div>
+              <ul class="stack"><li>Python</li><li>FastAPI</li><li>scikit-learn</li><li>pandas</li><li>Vanilla JS</li></ul>
+              <ul class="notes">
+                <li>Shared <code>features.py</code> across training and live API prevents train/serve skew.</li>
+                <li>Pre-qualifying picks drop to 44.3% (1.541 log loss), flagged openly in the app.</li>
+              </ul>
+              <p class="links">
+                <a class="primary" href="https://apexpredict-app-fronte.vercel.app" target="_blank" rel="noopener noreferrer">Live app &#8599;</a>
+                <a href="https://github.com/Milind2805/ApexPredict" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                <a href="https://apexpredict-app.onrender.com/docs" target="_blank" rel="noopener noreferrer">API docs &#8599;</a>
+              </p>
+            </div>
           </div>
+        </article>
 
-          <div class="stack"><span>Next.js 16</span><span>Tailwind</span><span>Supabase</span><span>Postgres RLS</span><span>Gemini</span></div>
-
-          <details class="notes-d">
-            <summary>Engineering notes</summary>
-            <ul>
-              <li>Postgres Row-Level Security separates pending submissions from approved material.</li>
-              <li>Server-side permission checks generate 60s signed URLs from private storage.</li>
-              <li>Includes user reporting, moderator review queue, and Gemini question tagging.</li>
-            </ul>
-          </details>
-
-          <p class="links">
-            <a class="primary" href="https://manit-civil-portal.vercel.app" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
-            <a href="https://github.com/Milind2805/manit-civil-portal" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
-          </p>
-        </div>
-      </article>
-
-      <!-- DWG 02 -->
-      <article class="plate flip reveal">
-        <div class="plate-media">
-          <div class="frame">
-            <span class="plate-no">PLATE 02</span>
-            <img src="assets/ApexPredict.webp" width="1400" height="753" loading="lazy" decoding="async" alt="ApexPredict dashboard: win probability gauge and what-if sliders for a driver" />
+        <!-- 3 -->
+        <article class="car" style="--team:#ff4d6d">
+          <button class="car-row" type="button" aria-expanded="false" aria-controls="p-pit">
+            <span class="pos">3</span>
+            <span class="code">PIT</span>
+            <span class="name">PitWall + QueueForge</span>
+            <span class="c-cat cat">Streaming + C++ queue</span>
+            <span class="c-head head"><b class="pu">0.782</b> log loss, 8-fold CV</span>
+            <span class="c-sec sectors" aria-label="Source on GitHub, held-out evaluation, no live demo"><i class="on"></i><i class="on pu"></i><i></i></span>
+            <span class="c-upd upd" data-repo="Pitwall">—</span>
+            <span class="chev" aria-hidden="true"></span>
+          </button>
+          <div class="car-panel" id="p-pit">
+            <div class="media">
+              <img src="assets/Pitwall_Dashboard.webp" width="1400" height="799" loading="lazy" decoding="async" alt="PitWall dashboard: track map, leaderboard with gaps and tyres, and speed trace" />
+              <p class="cap">ONBOARD — PitWall replay: track map, gaps, tyres</p>
+            </div>
+            <div class="body">
+              <p class="desc">Replay dashboard for 46 F1 races (2023–2024 OpenF1) streaming timing, telemetry, and lap-by-lap win probabilities over WebSockets while delegating jobs to my C++ job queue.</p>
+              <div class="kpis">
+                <div><span class="k">0.782</span><span class="l">8-fold CV log loss, 46 races</span></div>
+                <div><span class="k">~385k</span><span class="l">events streamed (Italian GP)</span></div>
+              </div>
+              <div class="rc"><span class="rc-tag">RACE CONTROL</span><p>Parity checks caught a look-ahead leak: training used a lap the live server could not have seen yet. Fixing it moved honest log loss from 0.754 to 0.782.</p></div>
+              <ul class="stack"><li>Python</li><li>FastAPI</li><li>WebSockets</li><li>C++ QueueForge</li><li>HistGradientBoosting</li></ul>
+              <ul class="notes">
+                <li>Sends per-lap jobs to <strong>QueueForge</strong> (C++ priority broker) with visibility timeouts, worker crash recovery, and stale-run filtering.</li>
+                <li>Scored strictly out-of-fold so no race is predicted by a model trained on it.</li>
+              </ul>
+              <p class="links">
+                <a class="primary" href="https://github.com/Milind2805/Pitwall" target="_blank" rel="noopener noreferrer">PitWall repo &#8599;</a>
+                <a href="https://github.com/Milind2805/QueueForge" target="_blank" rel="noopener noreferrer">QueueForge repo &#8599;</a>
+              </p>
+            </div>
           </div>
-          <p class="cap">FIG. 3 — ApexPredict what-if explorer</p>
-        </div>
+        </article>
 
-        <div class="plate-body">
-          <p class="meta">DWG-02 &nbsp;·&nbsp; FORECASTING + API <span class="pushed" data-repo="ApexPredict" hidden></span></p>
-          <h3>ApexPredict</h3>
-          <p class="desc">F1 race winner and qualifying predictor trained on 175 races (2019–2026) with strict season-held-out validation, feature log-odds explanations, race simulation, and Monte Carlo projections.</p>
-
-          <div class="results">
-            <div class="res"><span class="num">58.7%</span><span class="lbl">held-out winners (pole: 55.4%)</span></div>
-            <div class="res"><span class="num">1.129</span><span class="lbl">held-out log loss, 2022–25</span></div>
+        <!-- 4 -->
+        <article class="car" style="--team:#4c8dff">
+          <button class="car-row" type="button" aria-expanded="false" aria-controls="p-bid">
+            <span class="pos">4</span>
+            <span class="code">BID</span>
+            <span class="name">BidSense</span>
+            <span class="c-cat cat">Eval-first RAG</span>
+            <span class="c-head head"><b class="pu">13/16</b> OK, 0 wrong</span>
+            <span class="c-sec sectors" aria-label="Source on GitHub, held-out evaluation, live demo"><i class="on"></i><i class="on pu"></i><i class="on"></i></span>
+            <span class="c-upd upd" data-repo="BidSense">—</span>
+            <span class="chev" aria-hidden="true"></span>
+          </button>
+          <div class="car-panel" id="p-bid">
+            <div class="media">
+              <img src="assets/BidSense.webp" width="1400" height="648" loading="lazy" decoding="async" alt="BidSense tender Q&amp;A app with suggested questions and a chat box" />
+              <p class="cap">ONBOARD — BidSense, page-cited tender Q&amp;A</p>
+            </div>
+            <div class="body">
+              <p class="desc">Page-cited Q&amp;A over construction tender PDFs (including scanned pages), tuned against a 16-question benchmark rather than hand-picked demos.</p>
+              <div class="kpis">
+                <div><span class="k">13 / 16</span><span class="l">verified OK, up from 8 / 16</span></div>
+                <div><span class="k">0</span><span class="l">wrong answers on benchmark</span></div>
+              </div>
+              <div class="rc"><span class="rc-tag">RACE CONTROL</span><p>Top-5 hybrid retrieval gave 8 OK and 5 WRONG. Top-10 with neighbor chunks and query rewriting reached 13 OK, 3 CHECK, 0 WRONG.</p></div>
+              <ul class="stack"><li>Python</li><li>Hybrid search</li><li>Embeddings</li><li>Gemini API</li><li>Streamlit</li></ul>
+              <ul class="notes">
+                <li>Table-aware ~500-char chunking keeps numbers paired with tender row labels.</li>
+                <li>Flags conflicting EMD figures across pages instead of silently picking one.</li>
+              </ul>
+              <p class="links">
+                <a class="primary" href="https://tenderrag-kfh9jgdadjg9jgyasb6dtz.streamlit.app/" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
+                <a href="https://github.com/Milind2805/BidSense" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+              </p>
+            </div>
           </div>
+        </article>
 
-          <div class="broke">
-            <b>WHERE IT BROKE</b>
-            <p>An XGBoost + SMOTE setup scored 96.4% until season splits exposed row-level leakage. I dropped it. Pre-qualifying picks fall to 44.3%, and the app says so.</p>
-          </div>
-
-          <div class="stack"><span>Python</span><span>FastAPI</span><span>scikit-learn</span><span>pandas</span><span>Vanilla JS</span></div>
-
-          <details class="notes-d">
-            <summary>Engineering notes</summary>
-            <ul>
-              <li>Shared <code>features.py</code> across training and live API prevents train/serve skew.</li>
-              <li>Pre-qualifying picks drop to 44.3% (1.541 log loss), flagged openly in the app.</li>
-            </ul>
-          </details>
-
-          <p class="links">
-            <a class="primary" href="https://apexpredict-app-fronte.vercel.app" target="_blank" rel="noopener noreferrer">Live app &#8599;</a>
-            <a href="https://github.com/Milind2805/ApexPredict" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-            <a href="https://apexpredict-app.onrender.com/docs" target="_blank" rel="noopener noreferrer">API docs &#8599;</a>
-          </p>
-        </div>
-      </article>
-
-      <!-- DWG 03 -->
-      <article class="plate reveal">
-        <div class="plate-media">
-          <div class="frame">
-            <span class="plate-no">PLATE 03</span>
-            <img src="assets/Pitwall_Dashboard.webp" width="1400" height="799" loading="lazy" decoding="async" alt="PitWall dashboard: track map, leaderboard with gaps and tyres, and speed trace" />
-          </div>
-          <p class="cap">FIG. 4 — PitWall replay: track map, gaps, tyres</p>
-        </div>
-
-        <div class="plate-body">
-          <p class="meta">DWG-03 &nbsp;·&nbsp; STREAMING + C++ QUEUE <span class="pushed" data-repo="Pitwall" hidden></span></p>
-          <h3>PitWall + QueueForge</h3>
-          <p class="desc">Replay dashboard for 46 F1 races (2023–2024 OpenF1) streaming timing, telemetry, and lap-by-lap win probabilities over WebSockets while delegating jobs to my C++ job queue.</p>
-
-          <div class="results">
-            <div class="res"><span class="num">0.782</span><span class="lbl">8-fold CV log loss, 46 races</span></div>
-            <div class="res"><span class="num">~385k</span><span class="lbl">events streamed (Italian GP)</span></div>
-          </div>
-
-          <div class="broke">
-            <b>WHERE IT BROKE</b>
-            <p>Parity checks caught a look-ahead leak: training used a lap the live server could not have seen yet. Fixing it moved honest log loss from 0.754 to 0.782.</p>
-          </div>
-
-          <div class="stack"><span>Python</span><span>FastAPI</span><span>WebSockets</span><span>C++ QueueForge</span><span>HistGradientBoosting</span></div>
-
-          <details class="notes-d">
-            <summary>Engineering notes</summary>
-            <ul>
-              <li>Sends per-lap jobs to <strong>QueueForge</strong> (C++ priority broker) with visibility timeouts, worker crash recovery, and stale-run filtering.</li>
-              <li>Scored strictly out-of-fold so no race is predicted by a model trained on it.</li>
-            </ul>
-          </details>
-
-          <p class="links">
-            <a class="primary" href="https://github.com/Milind2805/Pitwall" target="_blank" rel="noopener noreferrer">PitWall repo &#8599;</a>
-            <a href="https://github.com/Milind2805/QueueForge" target="_blank" rel="noopener noreferrer">QueueForge repo &#8599;</a>
-          </p>
-        </div>
-      </article>
-
-      <!-- DWG 04 -->
-      <article class="plate flip reveal">
-        <div class="plate-media">
-          <div class="frame">
-            <span class="plate-no">PLATE 04</span>
-            <img src="assets/BidSense.webp" width="1400" height="648" loading="lazy" decoding="async" alt="BidSense tender Q&amp;A app with suggested questions and a chat box" />
-          </div>
-          <p class="cap">FIG. 5 — BidSense, page-cited tender Q&amp;A</p>
-        </div>
-
-        <div class="plate-body">
-          <p class="meta">DWG-04 &nbsp;·&nbsp; EVAL-FIRST RAG <span class="pushed" data-repo="BidSense" hidden></span></p>
-          <h3>BidSense</h3>
-          <p class="desc">Page-cited Q&amp;A over construction tender PDFs (including scanned pages), tuned against a 16-question benchmark rather than hand-picked demos.</p>
-
-          <div class="results">
-            <div class="res"><span class="num">13 / 16</span><span class="lbl">verified OK, up from 8 / 16</span></div>
-            <div class="res"><span class="num">0</span><span class="lbl">wrong answers on benchmark</span></div>
-          </div>
-
-          <div class="broke">
-            <b>WHERE IT BROKE</b>
-            <p>Top-5 hybrid retrieval gave 8 OK and 5 WRONG. Top-10 with neighbor chunks and query rewriting reached 13 OK, 3 CHECK, 0 WRONG.</p>
-          </div>
-
-          <div class="stack"><span>Python</span><span>Hybrid search</span><span>Embeddings</span><span>Gemini API</span><span>Streamlit</span></div>
-
-          <details class="notes-d">
-            <summary>Engineering notes</summary>
-            <ul>
-              <li>Table-aware ~500-char chunking keeps numbers paired with tender row labels.</li>
-              <li>Flags conflicting EMD figures across pages instead of silently picking one.</li>
-            </ul>
-          </details>
-
-          <p class="links">
-            <a class="primary" href="https://tenderrag-kfh9jgdadjg9jgyasb6dtz.streamlit.app/" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
-            <a href="https://github.com/Milind2805/BidSense" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
-          </p>
-        </div>
-      </article>
+        <p class="tower-foot"><b>S1</b> source on GitHub &nbsp; <b class="pu">S2</b> held-out evaluation &nbsp; <b>S3</b> live demo &nbsp;·&nbsp; lit bar = yes, dark = not yet &nbsp;·&nbsp; UPD = time since last push (live from GitHub)</p>
+      </div>
     </section>
 
-    <!-- SHEET 03: DETAILS -->
-    <section id="more" class="section" aria-labelledby="more-h">
+    <!-- SUPPORT RACE -->
+    <section id="support" class="section" aria-labelledby="support-h">
       <div class="sec-head reveal">
-        <h2 id="more-h">Details</h2>
+        <h2 id="support-h">Support Race</h2>
         <span class="sub">Where civil meets data</span>
-        <span class="sheet-no">SHEET 03 / 06</span>
       </div>
 
-      <div class="details-grid">
-        <article class="detail reveal">
-          <span class="tag">DETAIL A &nbsp;·&nbsp; CV / CIVIL</span>
-          <h3>CrackSense</h3>
-          <p>EfficientNet-B0 crack classifier on SDNET2018 (56k concrete tiles). Split by source photo to avoid leakage: test PR-AUC 0.890, but only 0.557 on pavements it never saw in training.</p>
-          <div class="stack"><span>PyTorch</span><span>Streamlit</span><span>FastAPI</span><span>Docker</span></div>
-          <p class="links">
-            <a class="primary" href="https://crack-detection-sdnet-5s6om7brys8vlu2ywnmvbr.streamlit.app" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
-            <a href="https://github.com/Milind2805/CrackSense" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
-          </p>
-          <span class="pushed" data-repo="CrackSense" hidden></span>
+      <div class="tower reveal">
+        <div class="tower-head" aria-hidden="true">
+          <span>POS</span><span>CODE</span><span>PROJECT</span><span class="c-cat">CLASS</span><span class="c-head">HEADLINE</span><span class="c-sec">S1 S2 S3</span><span class="c-upd">UPD</span><span></span>
+        </div>
+
+        <article class="car" style="--team:#8bd450">
+          <button class="car-row" type="button" aria-expanded="false" aria-controls="p-crack">
+            <span class="pos">5</span>
+            <span class="code">CRK</span>
+            <span class="name">CrackSense</span>
+            <span class="c-cat cat">CV / civil</span>
+            <span class="c-head head"><b class="pu">0.890</b> PR-AUC, held-out</span>
+            <span class="c-sec sectors" aria-label="Source on GitHub, held-out evaluation, live demo"><i class="on"></i><i class="on pu"></i><i class="on"></i></span>
+            <span class="c-upd upd" data-repo="CrackSense">—</span>
+            <span class="chev" aria-hidden="true"></span>
+          </button>
+          <div class="car-panel single" id="p-crack">
+            <div class="body">
+              <p class="desc">EfficientNet-B0 crack classifier on SDNET2018 (56k concrete tiles). Split by source photo to avoid leakage: test PR-AUC 0.890.</p>
+              <div class="rc"><span class="rc-tag">RACE CONTROL</span><p>Only 0.557 PR-AUC on pavements the model never saw in training. Reported, not hidden.</p></div>
+              <ul class="stack"><li>PyTorch</li><li>Streamlit</li><li>FastAPI</li><li>Docker</li></ul>
+              <p class="links">
+                <a class="primary" href="https://crack-detection-sdnet-5s6om7brys8vlu2ywnmvbr.streamlit.app" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
+                <a href="https://github.com/Milind2805/CrackSense" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+              </p>
+            </div>
+          </div>
         </article>
 
-        <article class="detail reveal">
-          <span class="tag">DETAIL B &nbsp;·&nbsp; DATA / INFRA</span>
-          <h3>OverrunLens</h3>
-          <p>PDF-to-dashboard pipeline over 1,720 central-government infrastructure projects. 52.5% of ongoing projects have no revised date logged. Caught an extraction bug that put 911 projects in Ladakh (true count: 7).</p>
-          <div class="stack"><span>pdfplumber</span><span>pandas</span><span>SQLite</span><span>Power BI</span></div>
-          <p class="links">
-            <a class="primary" href="https://github.com/Milind2805/OverrunLens" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
-          </p>
-          <span class="pushed" data-repo="OverrunLens" hidden></span>
+        <article class="car" style="--team:#f5c542">
+          <button class="car-row" type="button" aria-expanded="false" aria-controls="p-over">
+            <span class="pos">6</span>
+            <span class="code">OVR</span>
+            <span class="name">OverrunLens</span>
+            <span class="c-cat cat">Data / infra</span>
+            <span class="c-head head"><b class="pu">52.5%</b> ongoing, no revised date</span>
+            <span class="c-sec sectors" aria-label="Source on GitHub, no held-out evaluation, no live demo"><i class="on"></i><i></i><i></i></span>
+            <span class="c-upd upd" data-repo="OverrunLens">—</span>
+            <span class="chev" aria-hidden="true"></span>
+          </button>
+          <div class="car-panel single" id="p-over">
+            <div class="body">
+              <p class="desc">PDF-to-dashboard pipeline over 1,720 central-government infrastructure projects (₹150 Cr+), built from a 200+ page report with no CSV or API.</p>
+              <div class="rc"><span class="rc-tag">RACE CONTROL</span><p>An extraction bug put 911 projects in Ladakh. True count: 7. Cross-validated the table output against raw word positions and corrected it.</p></div>
+              <ul class="stack"><li>pdfplumber</li><li>pandas</li><li>SQLite</li><li>Power BI</li></ul>
+              <p class="links">
+                <a class="primary" href="https://github.com/Milind2805/OverrunLens" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+              </p>
+            </div>
+          </div>
         </article>
 
-        <article class="detail reveal">
-          <span class="tag">DETAIL C &nbsp;·&nbsp; ANALYTICS</span>
-          <h3>Olist Retention</h3>
-          <p>Cohort analysis of 93,350 marketplace customers. Retention is flat at about 1.3% at 90 days, so the recommendation targets categories that already retain well instead of blanket fixes.</p>
-          <div class="stack"><span>SQL</span><span>Python</span><span>Power BI</span></div>
-          <p class="links">
-            <a class="primary" href="https://github.com/Milind2805/olist-retention-analysis" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
-          </p>
-          <span class="pushed" data-repo="olist-retention-analysis" hidden></span>
+        <article class="car" style="--team:#9aa4b2">
+          <button class="car-row" type="button" aria-expanded="false" aria-controls="p-olist">
+            <span class="pos">7</span>
+            <span class="code">OLS</span>
+            <span class="name">Olist Retention</span>
+            <span class="c-cat cat">Analytics</span>
+            <span class="c-head head"><b class="pu">93,350</b> customers, cohorts</span>
+            <span class="c-sec sectors" aria-label="Source on GitHub, no held-out evaluation, no live demo"><i class="on"></i><i></i><i></i></span>
+            <span class="c-upd upd" data-repo="olist-retention-analysis">—</span>
+            <span class="chev" aria-hidden="true"></span>
+          </button>
+          <div class="car-panel single" id="p-olist">
+            <div class="body">
+              <p class="desc">Cohort analysis of a Brazilian marketplace. Retention is flat at about 1.3% at 90 days, so the recommendation targets categories that already retain well instead of blanket fixes.</p>
+              <ul class="stack"><li>SQL</li><li>Python</li><li>Power BI</li></ul>
+              <p class="links">
+                <a class="primary" href="https://github.com/Milind2805/olist-retention-analysis" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+              </p>
+            </div>
+          </div>
         </article>
       </div>
     </section>
 
-    <!-- SHEET 04: GENERAL NOTES -->
-    <section id="notes" class="section" aria-labelledby="notes-h">
+    <!-- RACE CONTROL -->
+    <section id="control" class="section" aria-labelledby="control-h">
       <div class="sec-head reveal">
-        <h2 id="notes-h">General Notes</h2>
+        <h2 id="control-h">Race Control</h2>
+        <span class="sub">Messages: what broke, and what I did about it</span>
+      </div>
+
+      <ol class="messages reveal">
+        <li><i class="flag yellow" aria-hidden="true"></i><span class="who">APEXPREDICT</span><p>XGBOOST + SMOTE AT 96.4% &mdash; ROW-LEVEL LEAKAGE FOUND &mdash; MODEL DROPPED, SEASON-HELD-OUT SPLITS INTRODUCED</p><span class="st clear">CLEAR</span></li>
+        <li><i class="flag yellow" aria-hidden="true"></i><span class="who">PITWALL</span><p>LOOK-AHEAD LEAK IN TRAINING ROWS &mdash; LOG LOSS 0.754 &rarr; 0.782 &mdash; HONEST NUMBER PUBLISHED</p><span class="st clear">CLEAR</span></li>
+        <li><i class="flag yellow" aria-hidden="true"></i><span class="who">BIDSENSE</span><p>TOP-5 HYBRID RETRIEVAL: 8 OK / 5 WRONG &mdash; RETRIEVAL REBUILT &mdash; 13 OK / 0 WRONG</p><span class="st clear">CLEAR</span></li>
+        <li><i class="flag yellow" aria-hidden="true"></i><span class="who">OVERRUNLENS</span><p>911 PROJECTS ATTRIBUTED TO LADAKH &mdash; EXTRACTION BUG &mdash; CORRECTED TO 7</p><span class="st clear">CLEAR</span></li>
+        <li><i class="flag blue" aria-hidden="true"></i><span class="who">CRACKSENSE</span><p>UNSEEN PAVEMENTS: PR-AUC 0.557 AGAINST 0.890 OVERALL &mdash; LIMITATION REPORTED IN README</p><span class="st noted">NOTED</span></li>
+        <li><i class="flag blue" aria-hidden="true"></i><span class="who">APEXPREDICT</span><p>PRE-QUALIFYING PICKS AT 44.3% &mdash; DISCLOSED INSIDE THE APP</p><span class="st noted">NOTED</span></li>
+      </ol>
+    </section>
+
+    <!-- TEAM RADIO -->
+    <section id="radio" class="section" aria-labelledby="radio-h">
+      <div class="sec-head reveal">
+        <h2 id="radio-h">Team Radio</h2>
         <span class="sub">How I work</span>
-        <span class="sheet-no">SHEET 04 / 06</span>
       </div>
 
-      <div class="notes-grid">
-        <p class="about-lead reveal">
-          I'm a civil engineering student at MANIT Bhopal who builds software and ML systems. Much of my work sits where infrastructure meets data: a crack classifier, cost-overrun analysis of government projects, a study portal for my department, and a RAG tool for construction tenders. F1 data is where I stress-test the engineering.
-        </p>
-        <ol class="notes reveal">
-          <li>
-            <strong>Evaluate on data the model never saw.</strong>
-            <span>Season, race and photo-grouped splits in ApexPredict, PitWall and CrackSense.</span>
-          </li>
-          <li>
-            <strong>Publish the failures.</strong>
-            <span>44.3% pre-qualifying accuracy, 0.557 PR-AUC on unseen pavements, and the leaks I found along the way.</span>
-          </li>
-          <li>
-            <strong>Ship it, then break it.</strong>
-            <span>Live apps, API docs, CI, and failure tests for the queue: kill the worker, watch the backlog drain.</span>
-          </li>
-        </ol>
+      <p class="about-lead reveal">
+        I'm a civil engineering student at MANIT Bhopal who builds software and ML systems. Much of my work sits where infrastructure meets data: a crack classifier, cost-overrun analysis of government projects, a study portal for my department, and a RAG tool for construction tenders. F1 data is where I stress-test the engineering.
+      </p>
+
+      <div class="radio-grid">
+        <article class="radio reveal">
+          <div class="radio-top"><span>MKS</span><span class="wave" aria-hidden="true"></span><span class="rec">RADIO 01</span></div>
+          <p class="quote">&ldquo;Evaluate on data the model never saw.&rdquo;</p>
+          <p class="sub">Season, race and photo-grouped splits in ApexPredict, PitWall and CrackSense.</p>
+        </article>
+        <article class="radio reveal">
+          <div class="radio-top"><span>MKS</span><span class="wave" aria-hidden="true"></span><span class="rec">RADIO 02</span></div>
+          <p class="quote">&ldquo;Publish the failures.&rdquo;</p>
+          <p class="sub">44.3% pre-qualifying accuracy, 0.557 PR-AUC on unseen pavements, and the leaks I found along the way.</p>
+        </article>
+        <article class="radio reveal">
+          <div class="radio-top"><span>MKS</span><span class="wave" aria-hidden="true"></span><span class="rec">RADIO 03</span></div>
+          <p class="quote">&ldquo;Ship it, then break it.&rdquo;</p>
+          <p class="sub">Live apps, API docs, CI, and failure tests for the queue: kill the worker, watch the backlog drain.</p>
+        </article>
       </div>
     </section>
 
-    <!-- SHEET 05: SCHEDULE -->
-    <section id="skills" class="section" aria-labelledby="skills-h">
+    <!-- PIT WALL -->
+    <section id="pitwall" class="section" aria-labelledby="pitwall-h">
       <div class="sec-head reveal">
-        <h2 id="skills-h">Schedule of Materials</h2>
+        <h2 id="pitwall-h">Pit Wall</h2>
         <span class="sub">Technical stack</span>
-        <span class="sheet-no">SHEET 05 / 06</span>
       </div>
 
-      <table class="schedule reveal">
-        <thead>
-          <tr><th scope="col">Mark</th><th scope="col">Category</th><th scope="col">Items</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td data-l="Mark">S1</td>
-            <th scope="row" data-l="Category">Languages</th>
-            <td data-l="Items"><span>C++</span><span>Python</span><span>C</span><span>SQL</span><span>JavaScript</span></td>
-          </tr>
-          <tr>
-            <td data-l="Mark">S2</td>
-            <th scope="row" data-l="Category">Backend &amp; Apps</th>
-            <td data-l="Items"><span>FastAPI</span><span>Next.js</span><span>WebSockets</span><span>Tailwind CSS</span><span>HTML/CSS</span><span>Streamlit</span></td>
-          </tr>
-          <tr>
-            <td data-l="Mark">S3</td>
-            <th scope="row" data-l="Category">Modeling &amp; Eval</th>
-            <td data-l="Items"><span>scikit-learn</span><span>PyTorch</span><span>pandas</span><span>NumPy</span><span>Power BI</span><span>Hybrid RAG</span><span>Backtesting</span></td>
-          </tr>
-          <tr>
-            <td data-l="Mark">S4</td>
-            <th scope="row" data-l="Category">Storage &amp; Infra</th>
-            <td data-l="Items"><span>PostgreSQL</span><span>SQLite</span><span>Supabase</span><span>Docker</span><span>GitHub Actions</span><span>Git &amp; GitHub</span><span>Linux</span><span>Vercel / Render</span></td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="wall">
+        <div class="wall-card reveal">
+          <h3><span class="tag">S1</span> Languages</h3>
+          <ul class="stack"><li>C++</li><li>Python</li><li>C</li><li>SQL</li><li>JavaScript</li></ul>
+        </div>
+        <div class="wall-card reveal">
+          <h3><span class="tag">S2</span> Backend &amp; Apps</h3>
+          <ul class="stack"><li>FastAPI</li><li>Next.js</li><li>WebSockets</li><li>Tailwind CSS</li><li>HTML/CSS</li><li>Streamlit</li></ul>
+        </div>
+        <div class="wall-card reveal">
+          <h3><span class="tag">S3</span> Modeling &amp; Eval</h3>
+          <ul class="stack"><li>scikit-learn</li><li>PyTorch</li><li>pandas</li><li>NumPy</li><li>Power BI</li><li>Hybrid RAG</li><li>Backtesting</li></ul>
+        </div>
+        <div class="wall-card reveal">
+          <h3><span class="tag">S4</span> Storage &amp; Infra</h3>
+          <ul class="stack"><li>PostgreSQL</li><li>SQLite</li><li>Supabase</li><li>Docker</li><li>GitHub Actions</li><li>Git &amp; GitHub</li><li>Linux</li><li>Vercel / Render</li></ul>
+        </div>
+      </div>
     </section>
 
-    <!-- SHEET 06: TITLE BLOCK / CONTACT -->
-    <section id="contact" class="section" aria-labelledby="contact-h">
-      <div class="sec-head reveal">
-        <h2 id="contact-h">Let's build something solid.</h2>
-        <span class="sheet-no">SHEET 06 / 06</span>
-      </div>
-
-      <div class="titleblock reveal">
-        <div class="cell wide">
-          <span class="lbl">PROJECT</span>
-          <span class="val">Open to SDE, backend, data and ML roles, or technical collaborations</span>
+    <!-- FINISH LINE -->
+    <section id="contact" class="section finish reveal" aria-labelledby="contact-h">
+      <div class="checker" aria-hidden="true"></div>
+      <div class="finish-inner">
+        <div>
+          <p class="kicker">FINISH LINE</p>
+          <h2 id="contact-h">Let's build something solid.</h2>
+          <p class="finish-sub">Open to SDE, backend, data, and ML roles or technical collaborations.</p>
         </div>
-        <div class="cell">
-          <span class="lbl">DRAWN BY</span>
-          <span class="val">Milind Kumar Singh</span>
-        </div>
-        <div class="cell">
-          <span class="lbl">EMAIL</span>
-          <span class="val"><a href="mailto:milindsingh316@gmail.com">milindsingh316@gmail.com</a></span>
-        </div>
-        <div class="cell">
-          <span class="lbl">RESUME</span>
-          <span class="val">
-            <a href="assets/resume-sde.pdf" target="_blank" rel="noopener noreferrer">SDE &#8599;</a>
-            &nbsp;/&nbsp;
-            <a href="assets/resume-data.pdf" target="_blank" rel="noopener noreferrer">Data / ML &#8599;</a>
-          </span>
-        </div>
-        <div class="cell">
-          <span class="lbl">ELSEWHERE</span>
-          <span class="val">
-            <a href="https://github.com/Milind2805" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-            &nbsp;/&nbsp;
-            <a href="https://linkedin.com/in/milind-kumar-singh-a84173382" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
-          </span>
-        </div>
-        <div class="cell">
-          <span class="lbl">CHECKED</span>
-          <span class="val">Against held-out data</span>
-        </div>
-        <div class="cell">
-          <span class="lbl">REV (LAST PUSH TO THIS SITE)</span>
-          <span class="val" id="rev">—</span>
+        <div class="finish-actions">
+          <a href="mailto:milindsingh316@gmail.com" class="btn btn-primary">milindsingh316@gmail.com</a>
+          <a href="assets/resume-sde.pdf" target="_blank" rel="noopener noreferrer" class="btn">SDE Resume &#8599;</a>
+          <a href="assets/resume-data.pdf" target="_blank" rel="noopener noreferrer" class="btn">Data / ML Resume &#8599;</a>
         </div>
       </div>
+      <div class="checker" aria-hidden="true"></div>
     </section>
   </main>
 
   <footer class="container footer">
-    <span>MILIND KUMAR SINGH</span>
-    <span>This site: semantic HTML, CSS &amp; vanilla JS, no framework. Fonts self-hosted.</span>
+    <span>MILIND KUMAR SINGH &nbsp;·&nbsp; LAST PUSH TO THIS SITE: <b id="rev">—</b></span>
+    <span>This site: semantic HTML, CSS &amp; vanilla JS, no framework. Fonts self-hosted. Timing-screen styling is an homage, not affiliated with any racing series.</span>
   </footer>
 
   <script>
-    // 1. Theme toggle (paper / blueprint)
-    const root = document.documentElement;
-    const themeBtn = document.querySelector('.theme-toggle');
-    const themeTxt = themeBtn.querySelector('.theme-txt');
+    // 1. Clock in the timing bar
+    const clock = document.getElementById('clock');
+    const tick = () => { clock.textContent = new Date().toLocaleTimeString([], { hour12: false }); };
+    tick();
+    setInterval(tick, 1000);
 
-    function syncThemeBtn() {
-      const bp = root.dataset.theme === 'blueprint';
-      themeBtn.setAttribute('aria-pressed', String(bp));
-      themeBtn.setAttribute('aria-label', bp ? 'Switch to paper theme' : 'Switch to blueprint theme');
-      themeTxt.textContent = bp ? 'Paper' : 'Blueprint';
-      const meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.content = bp ? '#12305c' : '#f2eee3';
-    }
-    syncThemeBtn();
+    // 2. Timing tower: expand / collapse rows (first project open by default)
+    document.querySelectorAll('.car-row').forEach((btn, i) => {
+      const panel = document.getElementById(btn.getAttribute('aria-controls'));
+      const startOpen = i === 0;
+      panel.hidden = !startOpen;
+      btn.setAttribute('aria-expanded', String(startOpen));
+      btn.closest('.car').classList.toggle('open', startOpen);
 
-    themeBtn.addEventListener('click', () => {
-      const next = root.dataset.theme === 'blueprint' ? 'paper' : 'blueprint';
-      root.dataset.theme = next;
-      try { localStorage.setItem('theme', next); } catch (e) {}
-      syncThemeBtn();
+      btn.addEventListener('click', () => {
+        const open = btn.getAttribute('aria-expanded') !== 'true';
+        btn.setAttribute('aria-expanded', String(open));
+        panel.hidden = !open;
+        btn.closest('.car').classList.toggle('open', open);
+        if (open) panel.querySelectorAll('img').forEach(img => { img.loading = 'eager'; });
+      });
     });
 
-    // 2. Scroll reveal + animate Fig. 1 rows when visible
-    const targets = document.querySelectorAll('.reveal, .fig-row');
+    // 3. Radio waveforms (decorative)
+    document.querySelectorAll('.wave').forEach((w, n) => {
+      let html = '';
+      for (let i = 0; i < 34; i++) {
+        const h = 22 + Math.round(Math.abs(Math.sin((i + n * 5) * 0.9) * Math.cos(i * 0.37)) * 78);
+        html += `<i style="--h:${h}%;--d:${(i % 7) * 0.12}s"></i>`;
+      }
+      w.innerHTML = html;
+    });
+
+    // 4. Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
           if (entry.isIntersecting) {
-            entry.target.classList.add('visible', 'in');
+            entry.target.classList.add('visible');
             io.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12 });
-      targets.forEach(el => io.observe(el));
+      }, { threshold: 0.08 });
+      reveals.forEach(el => io.observe(el));
     } else {
-      targets.forEach(el => el.classList.add('visible', 'in'));
+      reveals.forEach(el => el.classList.add('visible'));
     }
 
-    // 3. Live GitHub data (static site, one public API call, fails silently)
+    // 5. Live GitHub data (static site, one public API call, fails silently)
     (function () {
       const USER = 'Milind2805';
       const KEY = 'gh-repos-v1';
@@ -547,35 +551,33 @@
 
       const ago = iso => {
         const s = Math.max(0, (Date.now() - new Date(iso).getTime()) / 1000);
-        if (s < 3600) return Math.max(1, Math.round(s / 60)) + 'm ago';
-        if (s < 86400) return Math.round(s / 3600) + 'h ago';
-        if (s < 86400 * 60) return Math.round(s / 86400) + 'd ago';
-        return Math.round(s / 86400 / 30) + ' months ago';
+        if (s < 3600) return Math.max(1, Math.round(s / 60)) + 'm';
+        if (s < 86400) return Math.round(s / 3600) + 'h';
+        if (s < 86400 * 60) return Math.round(s / 86400) + 'd';
+        return Math.round(s / 86400 / 30) + 'mo';
       };
 
       function render(repos) {
         const byName = {};
         repos.forEach(r => { byName[r.name] = r; });
 
-        document.querySelectorAll('.pushed[data-repo]').forEach(el => {
+        document.querySelectorAll('.upd[data-repo]').forEach(el => {
           const r = byName[el.dataset.repo];
           if (!r) return;
-          el.textContent = '· updated ' + ago(r.pushed_at);
-          el.hidden = false;
+          el.textContent = ago(r.pushed_at);
+          el.title = 'Last push: ' + new Date(r.pushed_at).toLocaleString();
         });
 
         const others = repos.filter(r => r.name !== 'portfolio' && r.name !== USER);
         const latest = others.slice().sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))[0];
         const status = document.getElementById('gh-status');
         if (latest) {
-          status.textContent = '● live from GitHub: ' + repos.length + ' public repos, last push to ' + latest.name + ' ' + ago(latest.pushed_at);
+          status.textContent = '● LIVE FROM GITHUB: ' + repos.length + ' PUBLIC REPOS · LAST PUSH TO ' + latest.name.toUpperCase() + ' ' + ago(latest.pushed_at) + ' AGO';
           status.hidden = false;
         }
 
         const site = byName['portfolio'];
-        if (site) {
-          document.getElementById('rev').textContent = new Date(site.pushed_at).toISOString().slice(0, 10);
-        }
+        if (site) document.getElementById('rev').textContent = new Date(site.pushed_at).toISOString().slice(0, 10);
       }
 
       function load() {
@@ -595,27 +597,21 @@
       load().then(render).catch(() => {});
     })();
 
-    // 4. Resume dropdown: tap, outside click, Escape
+    // 6. Resume dropdown: tap, outside click, Escape
     const resumeMenu = document.querySelector('.resume-menu');
     const resumeTrigger = document.querySelector('.resume-trigger');
-
     const closeResume = () => {
       resumeMenu.classList.remove('open');
       resumeTrigger.setAttribute('aria-expanded', 'false');
     };
-
     resumeTrigger.addEventListener('click', e => {
       e.stopPropagation();
       const isOpen = resumeMenu.classList.toggle('open');
       resumeTrigger.setAttribute('aria-expanded', String(isOpen));
     });
-
     document.addEventListener('click', closeResume);
     document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') {
-        closeResume();
-        resumeTrigger.blur();
-      }
+      if (e.key === 'Escape') { closeResume(); resumeTrigger.blur(); }
     });
   </script>
 </body>
