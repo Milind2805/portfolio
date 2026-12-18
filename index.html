@@ -264,11 +264,12 @@
         <div class="plate-body">
           <p class="meta">DWG-04 &nbsp;·&nbsp; EVAL-FIRST RAG <span class="pushed" data-repo="CiteDoc" hidden></span></p>
           <h3>CiteDoc</h3>
-          <p class="desc">Page-cited Q&amp;A over PDF, Word and text files, including scanned and Hindi pages. Tested on tenders against 35 questions I wrote, not hand-picked demos.</p>
+          <p class="desc">Page-cited Q&amp;A over PDF, Word and text files, including scanned and Hindi pages. Tested on tenders against 35 questions I wrote, not hand-picked demos. Also runs fully offline with a local model, so documents never leave the laptop.</p>
 
           <div class="results">
             <div class="res"><span class="num">17 / 19</span><span class="lbl">OK on my test split (18 / 19 checked by hand)</span></div>
             <div class="res"><span class="num">1.1</span><span class="lbl">Gemini calls per question, down from 2</span></div>
+            <div class="res"><span class="num">28 / 35</span><span class="lbl">OK offline with a local Qwen 4B, same as Gemini, but about 30× slower</span></div>
           </div>
 
           <div class="broke">
@@ -276,7 +277,7 @@
             <p>Top-5 hybrid retrieval gave 8 OK and 5 WRONG on the first 16 questions. A scanned estimate was refused outright because its OCR text scored 0.0, and "when are bids opened" missed a page that says "Opening". Fixes: top-10 with neighbor chunks, a skip of the early-refusal check on scanned pages, and word-stem matching.</p>
           </div>
 
-          <div class="stack"><span>Python</span><span>Hybrid search</span><span>Embeddings</span><span>Gemini API</span><span>Streamlit</span></div>
+          <div class="stack"><span>Python</span><span>Hybrid search</span><span>Embeddings</span><span>Gemini API</span><span>Streamlit</span><span>Ollama</span></div>
 
           <details class="notes-d">
             <summary>Engineering notes</summary>
@@ -284,6 +285,8 @@
               <li>Table-aware ~500-char chunking keeps numbers paired with tender row labels.</li>
               <li>Flags conflicting EMD figures across pages instead of silently picking one.</li>
               <li>Both question sets were used while tuning, so they are regression checks, not accuracy on unseen documents.</li>
+              <li>Offline mode keeps search, OCR and answers on the laptop and refuses remote Ollama or cloud models. Measured on the same 35 questions: about 30/35 right by hand against Gemini's 31/35, at roughly a minute per answer on a CPU.</li>
+<li>The local model once swapped two amounts and cited a file that did not exist. The page check flagged it, but my keyword scorer had marked it OK, so I hand-checked every answer.</li>
             </ul>
           </details>
 
