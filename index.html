@@ -182,8 +182,8 @@
           <p class="desc">F1 race winner and qualifying predictor trained on 175 races (2019–2026) with strict season-held-out validation, feature log-odds explanations, race simulation, and Monte Carlo projections.</p>
 
           <div class="results">
-            <div class="res"><span class="num">58.7%</span><span class="lbl">held-out winners (pole: 55.4%)</span></div>
-            <div class="res"><span class="num">1.129</span><span class="lbl">held-out log loss, 2022–25</span></div>
+            <div class="res"><span class="num">60.0%</span><span class="lbl">held-out winners (pole: 57.4%)</span></div>
+            <div class="res"><span class="num">1.119</span><span class="lbl">held-out log loss, 115 races, 2022–26</span></div>
           </div>
 
           <div class="broke">
@@ -204,7 +204,7 @@
           <p class="links">
             <a class="primary" href="https://apexpredict-app-fronte.vercel.app" target="_blank" rel="noopener noreferrer">Live app &#8599;</a>
             <a href="https://github.com/Milind2805/ApexPredict" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-            <a href="https://apexpredict-app.onrender.com/docs" target="_blank" rel="noopener noreferrer">API docs &#8599;</a>
+            <a href="https://apexpredict-6y0j.onrender.com/docs" target="_blank" rel="noopener noreferrer">API docs &#8599;</a>
           </p>
         </div>
       </article>
@@ -268,7 +268,7 @@
 
           <div class="results">
             <div class="res"><span class="num">17 / 19</span><span class="lbl">OK on my test split (18 / 19 checked by hand)</span></div>
-            <div class="res"><span class="num">1.1</span><span class="lbl">Gemini calls per question, down from 2</span></div>
+            <div class="res"><span class="num">1.2</span><span class="lbl">Gemini calls per question, down from 2</span></div>
             <div class="res"><span class="num">28 / 35</span><span class="lbl">OK offline with a local Qwen 4B, same as Gemini, but about 30× slower</span></div>
           </div>
 
@@ -291,7 +291,7 @@
           </details>
 
           <p class="links">
-            <a class="primary" href="https://citedoc-ueraak2g4ap6u7fgt2bbht.streamlit.app/" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
+            <a class="primary" href="https://citedoc-jstuqkjsqbqgxygfuburzy.streamlit.app/" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
             <a href="https://github.com/Milind2805/CiteDoc" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
           </p>
         </div>
@@ -302,7 +302,7 @@
     <section id="more" class="section" aria-labelledby="more-h">
       <div class="sec-head reveal">
         <h2 id="more-h">Details</h2>
-        <span class="sub">Where civil meets data</span>
+        <span class="sub">Smaller builds, civil and otherwise</span>
         <span class="sheet-no">SHEET 03 / 06</span>
       </div>
 
@@ -322,7 +322,7 @@
         <article class="detail reveal">
           <span class="tag">DETAIL B &nbsp;·&nbsp; DATA / INFRA</span>
           <h3>OverrunLens</h3>
-          <p>PDF-to-dashboard pipeline over 1,720 central-government infrastructure projects. 52.5% of ongoing projects have no revised date logged. Caught an extraction bug that put 911 projects in Ladakh (true count: 7).</p>
+          <p>PDF-to-dashboard pipeline over 1,720 central-government infrastructure projects. 881 (51.2%) are unfinished with no revised date, and 421 of those are already past their original date. Caught an extraction bug that put 911 projects in Ladakh (true count: 7).</p>
           <div class="stack"><span>pdfplumber</span><span>pandas</span><span>SQLite</span><span>Power BI</span></div>
           <p class="links">
             <a class="primary" href="https://github.com/Milind2805/OverrunLens" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
@@ -332,13 +332,47 @@
 
         <article class="detail reveal">
           <span class="tag">DETAIL C &nbsp;·&nbsp; ANALYTICS</span>
-          <h3>Olist Retention</h3>
+          <h3>RetainIQ</h3>
           <p>Cohort analysis of 93,350 marketplace customers. Retention is flat at about 1.3% at 90 days, so the recommendation targets categories that already retain well instead of blanket fixes.</p>
           <div class="stack"><span>SQL</span><span>Python</span><span>Power BI</span></div>
           <p class="links">
-            <a class="primary" href="https://github.com/Milind2805/olist-retention-analysis" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+            <a class="primary" href="https://github.com/Milind2805/RetainIQ" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
           </p>
-          <span class="pushed" data-repo="olist-retention-analysis" hidden></span>
+          <span class="pushed" data-repo="RetainIQ" hidden></span>
+        </article>
+
+        <article class="detail reveal">
+          <span class="tag">DETAIL D &nbsp;·&nbsp; LOCAL AI</span>
+          <h3>Silo</h3>
+          <p>Windows voice assistant that wakes on its name, transcribes speech on the laptop and answers through a local model. Passed 14 of 15 commands in each of two offline smoke tests, at about 16 seconds each with no GPU. It got 12 × 15 wrong, so simple sums now skip the model.</p>
+          <div class="stack"><span>Python</span><span>faster-whisper</span><span>Ollama</span></div>
+          <p class="links">
+            <a class="primary" href="https://github.com/Milind2805/silo-voice-assistant" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+          </p>
+          <span class="pushed" data-repo="silo-voice-assistant" hidden></span>
+        </article>
+
+        <article class="detail reveal">
+          <span class="tag">DETAIL E &nbsp;·&nbsp; C++ / SYSTEMS</span>
+          <h3>QueueForge</h3>
+          <p>Job queue written from scratch in C++17 with a write-ahead log, retries and crash recovery. Best run: 2,460 durable submits per second on a laptop. It is one broker on one machine, so there is no failover.</p>
+          <div class="stack"><span>C++17</span><span>CMake</span><span>GoogleTest</span><span>GitHub Actions</span></div>
+          <p class="links">
+            <a class="primary" href="https://github.com/Milind2805/QueueForge" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+          </p>
+          <span class="pushed" data-repo="QueueForge" hidden></span>
+        </article>
+
+        <article class="detail reveal">
+          <span class="tag">DETAIL F &nbsp;·&nbsp; NLP</span>
+          <h3>ReviewPulse</h3>
+          <p>DistilBERT fine-tuned on about 48k clothing reviews: macro F1 0.72 against 0.68 for a TF-IDF baseline. 76% of the positive reviews it called neutral contain a contrast word such as "but".</p>
+          <div class="stack"><span>DistilBERT</span><span>Hugging Face</span><span>SHAP</span><span>Streamlit</span></div>
+          <p class="links">
+            <a class="primary" href="https://clothing-review-sentiment-vbmtdxdk4tbmnskqvahtgp.streamlit.app" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
+            <a href="https://github.com/Milind2805/ReviewPulse" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+          </p>
+          <span class="pushed" data-repo="ReviewPulse" hidden></span>
         </article>
       </div>
     </section>
@@ -419,7 +453,7 @@
       <div class="titleblock reveal">
         <div class="cell wide">
           <span class="lbl">PROJECT</span>
-          <span class="val">Open to SDE, backend, data and ML roles, or technical collaborations</span>
+          <span class="val">Open to data analytics, SDE and ML internships for summer 2027 and 2028</span>
         </div>
         <div class="cell">
           <span class="lbl">DRAWN BY</span>
